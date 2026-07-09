@@ -69,7 +69,7 @@ My goal is to build a successful career in Cybersecurity, specializing in Govern
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: *(I'll add my LinkedIn profile soon.)*
+- 💼 LinkedIn: *https://www.linkedin.com/in/rubabamjad/*
 
 ---
 
